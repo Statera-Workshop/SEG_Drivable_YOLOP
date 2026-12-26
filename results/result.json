@@ -1,0 +1,17 @@
+{
+ "name": "scene_yolop",
+ "group": "SCENE",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "above the reference, repeatable",
+ "metric": "drivable area IoU with road",
+ "value": 0.6987,
+ "chance": 0.4168,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.004,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 15:19",
+ "notes": "YOLOP (Wu et al. 2022), official repository and End-to-end.pth (MIT), drivable-area head only, 640 px; 250 frames; precision 0.900, recall 0.758; repeat agreement 1.00000; seed 777"
+}
